@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    padding: 50px;
+    background: #f5f7fb;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#container {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.left {
+    background: #eef3ff;
+    padding: 35px;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+    border: 3px solid #4a6cf7;
+}
+
+.name {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.title {
+    text-align: center;
+    font-size: 14px;
+    color: #4a6cf7;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #4a6cf7;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.left p {
+    font-size: 14px;
+    margin: 6px 0;
+    color: #444;
+}
+
+.right {
+    padding: 40px;
+}
+
+.right h3 {
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #4a6cf7;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #e2e6f0;
+    padding-bottom: 6px;
+}
+
+.right p {
+    margin: 6px 0;
+    color: #333;
+    font-size: 14px;
+}
+
+.motto {
+    margin-top: 30px;
+    font-style: italic;
+    color: #555;
+}
